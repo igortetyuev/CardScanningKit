@@ -1,0 +1,945 @@
+{
+  "cards": [
+    {
+      "card": 1,
+      "expected": [
+        {
+          "address": "",
+          "company": "WITCH FOR HIRE",
+          "email": "CARMILLA004@GMAIL.COM",
+          "firstName": "Carmilla",
+          "jobTitle": "",
+          "lastName": "Harker",
+          "notes": "Spellwork, Rituals, Cleansings",
+          "phones": [],
+          "website": ""
+        }
+      ],
+      "files": [
+        "1.jpg",
+        "1_2.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 2,
+      "expected": [
+        {
+          "address": "29460 Chain Bridge Road, Dakton, Virginia 22124",
+          "company": "Oakton Cigars, Vapes & More",
+          "email": "oaktoncigarsandvapes@gmail.com",
+          "firstName": "Vatche",
+          "jobTitle": "Owner",
+          "lastName": "Sarkisian",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "5713403445"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "2.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 3,
+      "expected": [
+        {
+          "address": "17 Fairfax St Berkeley Springs WV 25411",
+          "company": "PANHANDLE",
+          "email": "PanhandleCBD@gmail.com",
+          "firstName": "Lorraine",
+          "jobTitle": "Owner~Curator",
+          "lastName": "Wacaster",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "3042584316"
+            }
+          ],
+          "website": "PanhandleApothecary.com"
+        }
+      ],
+      "files": [
+        "3.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 4,
+      "expected": [
+        {
+          "address": "Yeni Çarşı Cad. Nuri Ziya Sok. No:33 Beyoğlu / İstanbul",
+          "company": "NURU ZIYA",
+          "email": "nur@nuruziyasuites.com",
+          "firstName": "",
+          "jobTitle": "",
+          "lastName": "",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "+902122935719"
+            },
+            {
+              "kind": "mobile",
+              "number": "+905334531913"
+            }
+          ],
+          "website": "www.nuruziyasuites.com"
+        }
+      ],
+      "files": [
+        "4.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 5,
+      "expected": [
+        {
+          "address": "",
+          "company": "MOTARY",
+          "email": "MotaryService@Gmail.com",
+          "firstName": "",
+          "jobTitle": "",
+          "lastName": "",
+          "notes": "MOBILE NOTARY SERVICE",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "7039577270"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "5.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 6,
+      "expected": [
+        {
+          "address": "8180 Greensboro Drive, Suite 300, McLean, Virginia 22102",
+          "company": "BetterBody MD",
+          "email": "paula@betterbodymd.com",
+          "firstName": "Paula",
+          "jobTitle": "Executive Assistant",
+          "lastName": "Fagulha-Matos",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "7036873601"
+            },
+            {
+              "kind": "mobile",
+              "number": "7036378910"
+            },
+            {
+              "kind": "fax",
+              "number": "7036873602"
+            }
+          ],
+          "website": "betterbodymd.com"
+        }
+      ],
+      "files": [
+        "6.jpg",
+        "6_2.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 7,
+      "expected": [
+        {
+          "address": "",
+          "company": "",
+          "email": "clockdoc333@gmail.com",
+          "firstName": "James",
+          "jobTitle": "",
+          "lastName": "Carter",
+          "notes": "",
+          "phones": [],
+          "website": "www.almostheaven-clocks.com"
+        },
+        {
+          "address": "1771 Valley Road, Berkeley Springs, WV 25411",
+          "company": "ALMOST HEAVEN ANTIQUE CLOCK MUSEUM",
+          "email": "",
+          "firstName": "",
+          "jobTitle": "",
+          "lastName": "",
+          "notes": "Specializing in horological oddities\nOpen: Fri-Sat. & Sun. 10-4",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "4438416212"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "7.jpg",
+        "7_2.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 8,
+      "expected": [
+        {
+          "address": "",
+          "company": "The American-Eurasian Art Foundation",
+          "email": "President1@eurasiacenter.org",
+          "firstName": "Dr. Joseph",
+          "jobTitle": "President",
+          "lastName": "Janco",
+          "notes": "New York, Washington, DC, Rome. Beverly Hills",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "12024940773"
+            }
+          ],
+          "website": "www.eurasiaartfoundation.org"
+        }
+      ],
+      "files": [
+        "8.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 9,
+      "expected": [
+        {
+          "address": "",
+          "company": "THE SALAMANCA SONS TRANSPORT LLC",
+          "email": "",
+          "firstName": "",
+          "jobTitle": "",
+          "lastName": "",
+          "notes": "CONCRETE PUMP\nSERVICE 24/7",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "5712375763"
+            },
+            {
+              "kind": "mobile",
+              "number": "5715199070"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "9.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 10,
+      "expected": [
+        {
+          "address": "",
+          "company": "Richardson Company Group",
+          "email": "RICHARDSONGROUPFLORIDA@GMAIL.COM",
+          "firstName": "Elaine",
+          "jobTitle": "Owner / Electrician",
+          "lastName": "Richardson",
+          "notes": "Residential - Commercial - Industrial - Maintenance - Automation\nElectrical - HVAC - Security - Locks",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "5615697084"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "10.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 11,
+      "expected": [
+        {
+          "address": "8300 Greensboro Drive, Suite 160A, Tyson's Corner, VA 22102",
+          "company": "LUMEN DENTAL",
+          "email": "",
+          "firstName": "",
+          "jobTitle": "",
+          "lastName": "",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "7032198575"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "11.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 12,
+      "expected": [
+        {
+          "address": "",
+          "company": "LUMEN DENTAL",
+          "email": "",
+          "firstName": "Nima",
+          "jobTitle": "",
+          "lastName": "Raoufinia",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "7032198575"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "12.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 13,
+      "expected": [
+        {
+          "address": "271 Wilkes Street, Berkeley Springs, WV 25411",
+          "company": "POLICE",
+          "email": "rgardnerbspd@morgancountywv.gov",
+          "firstName": "R.",
+          "jobTitle": "Chief of Police",
+          "lastName": "Gardner",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "3042581198"
+            },
+            {
+              "kind": "mobile",
+              "number": "3042580305"
+            }
+          ],
+          "website": "townofbath.org/police"
+        }
+      ],
+      "files": [
+        "13.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 14,
+      "expected": [
+        {
+          "address": "7000 W Palmetto Park Rd, Boca Raton FL 33433",
+          "company": "NB Travel & CRUISE LLC",
+          "email": "nellybeck@msn.com",
+          "firstName": "Nelly",
+          "jobTitle": "Owner & Travel Agent",
+          "lastName": "Beck",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "mobile",
+              "number": "9172263800"
+            },
+            {
+              "kind": "phone",
+              "number": "7185750017"
+            }
+          ],
+          "website": "www.nbitravel.com"
+        },
+        {
+          "address": "",
+          "company": "",
+          "email": "",
+          "firstName": "",
+          "jobTitle": "",
+          "lastName": "",
+          "notes": "Cruises, Vacation packages,\nAirline tickets, Hotels, Car rental,\nGuided bus tours, SPA vacations,\nHoneymoon and family reunion vacations,\nBar mitzvah trip to Israel,\nBusiness and corporate accounts,\nGroups and organizations, VIP services,\nExpress Visa and Passport.",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "7185750017"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "14.jpg",
+        "14_2.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 15,
+      "expected": [
+        {
+          "address": "",
+          "company": "M 20 ASSOCIATES",
+          "email": "rlandau@m20associates.com",
+          "firstName": "Richard",
+          "jobTitle": "",
+          "lastName": "Landau",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "9146108264"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "15.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 16,
+      "expected": [
+        {
+          "address": "",
+          "company": "BATON EQUITY PARTNERS",
+          "email": "ct@batonequity.com",
+          "firstName": "Chris",
+          "jobTitle": "Head of VC and Family Office",
+          "lastName": "Truglio",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "+19732247556"
+            }
+          ],
+          "website": "batonequity.com"
+        }
+      ],
+      "files": [
+        "16.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 17,
+      "expected": [
+        {
+          "address": "",
+          "company": "",
+          "email": "Spitkoff2@gmail.com",
+          "firstName": "STEVEN",
+          "jobTitle": "",
+          "lastName": "LOWELL PITKOFF",
+          "notes": "MARKETING | SALES | BUSINESS DEVELOPMENT",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "5165894439"
+            }
+          ],
+          "website": "www.StevenPitkoff.com"
+        }
+      ],
+      "files": [
+        "17.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 18,
+      "expected": [
+        {
+          "address": "",
+          "company": "",
+          "email": "lschneider@financialguide.com",
+          "firstName": "LOUIS",
+          "jobTitle": "Financial Services Representative",
+          "lastName": "SCHNEIDER",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "6318515403"
+            },
+            {
+              "kind": "mobile",
+              "number": "6312379214"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "18.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 19,
+      "expected": [
+        {
+          "address": "",
+          "company": "Weathered Bell Digital",
+          "email": "casey@weatheredbd.com",
+          "firstName": "Casey",
+          "jobTitle": "",
+          "lastName": "MacFarlane",
+          "notes": "Web Design, Lead Generation, SEO, & more",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "6469699607"
+            }
+          ],
+          "website": "weatheredbd.com"
+        }
+      ],
+      "files": [
+        "19.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 20,
+      "expected": [
+        {
+          "address": "",
+          "company": "Pensero",
+          "email": "guillem@pensero.ai",
+          "firstName": "Bill",
+          "jobTitle": "",
+          "lastName": "Abril",
+          "notes": "",
+          "phones": [],
+          "website": ""
+        }
+      ],
+      "files": [
+        "20.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 21,
+      "expected": [
+        {
+          "address": "",
+          "company": "EXIT FACTOR",
+          "email": "",
+          "firstName": "Junyu",
+          "jobTitle": "Owner",
+          "lastName": "Li",
+          "notes": "Business Valuation, Exit Planning, Employee Ownership",
+          "phones": [],
+          "website": "www.exitfactor.com/fort-lee"
+        }
+      ],
+      "files": [
+        "21.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 22,
+      "expected": [
+        {
+          "address": "",
+          "company": "COLDWELL BANKER",
+          "email": "eniyazov@gmail.com",
+          "firstName": "Edward",
+          "jobTitle": "LICENSED REAL ESTATE SALESPERSON",
+          "lastName": "Niyazov",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "9174787710"
+            }
+          ],
+          "website": "mrsoldny.com"
+        }
+      ],
+      "files": [
+        "22.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 23,
+      "expected": [
+        {
+          "address": "500 Seventh Avenue, 12A106, New York, NY 10018",
+          "company": "RE-VIVE",
+          "email": "msaladi@revivetoday.com",
+          "firstName": "MAHESH",
+          "jobTitle": "CFO and CRO",
+          "lastName": "SALADI",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "5169468400"
+            }
+          ],
+          "website": "www.re-vive.com"
+        }
+      ],
+      "files": [
+        "23.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 24,
+      "expected": [
+        {
+          "address": "52 Netherwood Circle, Edison, NJ 08820",
+          "company": "SCHOOLEY MITCHELL",
+          "email": "manik.bapat@schooleymitchell.com",
+          "firstName": "Manik",
+          "jobTitle": "Strategic-Partner",
+          "lastName": "Bapat",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "7323957579"
+            }
+          ],
+          "website": "www.schooleymitchell.com/mbapat"
+        }
+      ],
+      "files": [
+        "24.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 25,
+      "expected": [
+        {
+          "address": "",
+          "company": "",
+          "email": "movlanverdi.vugar@gmail.com",
+          "firstName": "VUGAR",
+          "jobTitle": "attorney at law",
+          "lastName": "MOVLANVERDI",
+          "notes": "Immigration | start-ups |\ninvestments",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "3463142959"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "25.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 26,
+      "expected": [
+        {
+          "address": "",
+          "company": "Zeeba CAPITAL",
+          "email": "huss.sharifi@zeebacap.com",
+          "firstName": "HUSS",
+          "jobTitle": "Managing Partner",
+          "lastName": "SHARIFI",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "6463731224"
+            }
+          ],
+          "website": "www.zeebacap.com"
+        }
+      ],
+      "files": [
+        "26.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 27,
+      "expected": [
+        {
+          "address": "310 Walton Avenue, Bronx, NY 10451",
+          "company": "1-800-GOT-JUNK?",
+          "email": "",
+          "firstName": "Johnpaul",
+          "jobTitle": "Commercial Sales Manager",
+          "lastName": "Jason",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "9179937885"
+            },
+            {
+              "kind": "mobile",
+              "number": "6464043859"
+            }
+          ],
+          "website": "1800gotjunk.com"
+        }
+      ],
+      "files": [
+        "27.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 28,
+      "expected": [
+        {
+          "address": "437 Madison Avenue, 18th Floor, New York, NY 10022",
+          "company": "Citizens",
+          "email": "ryan.salem@citizensbank.com",
+          "firstName": "Ryan",
+          "jobTitle": "Mortgage Loan Officer",
+          "lastName": "Salem",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "mobile",
+              "number": "9176563405"
+            },
+            {
+              "kind": "fax",
+              "number": "8552277705"
+            }
+          ],
+          "website": "lo.citizensbank.com/rsalem"
+        }
+      ],
+      "files": [
+        "28.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 29,
+      "expected": [
+        {
+          "address": "",
+          "company": "MCCASH STUDIOS",
+          "email": "ash@ashproduces.com",
+          "firstName": "Ash",
+          "jobTitle": "Founder",
+          "lastName": "Ahmed",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "7189303193"
+            }
+          ],
+          "website": "ashproduces.com"
+        }
+      ],
+      "files": [
+        "29.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 30,
+      "expected": [
+        {
+          "address": "",
+          "company": "Bay Electrical inc",
+          "email": "bayelectricalinc@gmail.com",
+          "firstName": "Nodir",
+          "jobTitle": "Master Electrician",
+          "lastName": "Ahmedov",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "9176240355"
+            }
+          ],
+          "website": "www.bayelectricalinc.com"
+        }
+      ],
+      "files": [
+        "30.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 31,
+      "expected": [
+        {
+          "address": "",
+          "company": "",
+          "email": "berol@synchronizedrisk.com",
+          "firstName": "Baha",
+          "jobTitle": "Commercial Insurance Advisor",
+          "lastName": "Erol",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "2012936831"
+            }
+          ],
+          "website": "www.synchronizedrisk.com"
+        }
+      ],
+      "files": [
+        "31.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 32,
+      "expected": [
+        {
+          "address": "301-304, Princes' Bsiness Skypark, A.B. Road, Indore-452010 (M.P.), India",
+          "company": "CDN Software Solutions Pvt. Ltd.",
+          "email": "jayagehani@cdnsol.com",
+          "firstName": "Jaya",
+          "jobTitle": "Sr. Manager - Global Business",
+          "lastName": "Gehani",
+          "notes": "ISO 9001:2015",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "+61408989495"
+            },
+            {
+              "kind": "mobile",
+              "number": "+19493912599"
+            },
+            {
+              "kind": "phone",
+              "number": "+917869709745"
+            }
+          ],
+          "website": ""
+        }
+      ],
+      "files": [
+        "32.jpg"
+      ],
+      "verified": true
+    },
+    {
+      "card": 33,
+      "expected": [
+        {
+          "address": "349 Scholes St., Ste. 305, Brooklyn, NY 11206",
+          "company": "TeamLogicIT",
+          "email": "rdewitt@TeamLogicIT.com",
+          "firstName": "Robert",
+          "jobTitle": "Owner",
+          "lastName": "DeWitt",
+          "notes": "",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "3479734437"
+            }
+          ],
+          "website": "TeamLogicIT.com/NorthBrooklynNY"
+        }
+      ],
+      "files": [
+        "33.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 34,
+      "expected": [
+        {
+          "address": "",
+          "company": "akqee",
+          "email": "cwilliams@akqee.com",
+          "firstName": "Cheryl",
+          "jobTitle": "CEO",
+          "lastName": "Williams",
+          "notes": "Learn, Build, Succeed",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "2059991060"
+            }
+          ],
+          "website": "akqee.com"
+        }
+      ],
+      "files": [
+        "34.jpg"
+      ],
+      "verified": false
+    },
+    {
+      "card": 35,
+      "expected": [
+        {
+          "address": "",
+          "company": "1031 FINANCIAL",
+          "email": "scott@1031financial.com",
+          "firstName": "SCOTT",
+          "jobTitle": "Founder",
+          "lastName": "OFFERMAN",
+          "notes": "By Appointment Only",
+          "phones": [
+            {
+              "kind": "phone",
+              "number": "9178870166"
+            },
+            {
+              "kind": "mobile",
+              "number": "6463861286"
+            }
+          ],
+          "website": "1031financial.com"
+        }
+      ],
+      "files": [
+        "35.jpg"
+      ],
+      "verified": true
+    }
+  ],
+  "language": "en",
+  "note": "Ground truth for the on-device AI eval harness. Seeded from fixtures-baseline.json's Apple Intelligence merge and corrected by hand; regenerate with android/tools/gen_groundtruth.py. Cards with verified=false have NOT been checked against their photograph and must not be used as a ship gate."
+}
